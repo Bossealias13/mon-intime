@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --bordeaux-profond: #8A1538;
+    --rose-poudre: #E6B0C6;       
+    --gris-anthracite: #2F4F4F;   
+    --blanc-casse: #F8F8F8;      
+    --or-rose: #B76E79;           
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--blanc-casse);
+    color: var(--gris-anthracite);
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Raleway', serif;
+    color: var(--bordeaux-profond);
+}
+h1 {
+    font-size: 2.8rem; 
+    font-weight: 700;  
+}
+h2 {
+    font-size: 2.2rem; 
+}
+
+/* = logo et slogan */
+.logo-slogan {
+    text-decoration: none;
+}
+
+.logo {
+    display: block;
+    font-family: 'Raleway', serif;
+    color: var(--blanc-casse);
+    font-size: 2.5rem; 
+    font-weight: 600;
+}
+.logo2 {
+    color: var(--bordeaux-profond);
+}
+
+.slogan {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic; 
+    font-size: 1.1rem;
+    color: var(--rose-poudre); 
+    font-weight: 800;
+}
+
+/* section hero */
+.hero-section {
+    color: var(--blanc-casse);
+}
+#hero {
+    min-height: 100vh; 
+    background: linear-gradient( to right, rgba(107, 79, 75, 0.7), rgba(107, 79, 75, 0.2) ), url('../../images/bg2-hero.webp');
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+}
+.hero-contenu {
+    flex-grow: 1; 
+    display: flex;
+    align-items: center; 
+}
+#hero h1 {
+    color: var(--blanc-casse);
+}
+
+
+/* Boutons */
+.btn-bouton {
+    color: var(--blanc-casse);
+    background-color: var(--bordeaux-profond);
+    border-color: var(--bordeaux-profond);
+    font-weight: 700; 
+    padding: 12px 30px; 
+    border-radius: 50px; 
+    transition: all 0.5s ease;
+    
+}
+
+.btn-bouton:hover, .btn-bouton:active {
+    color: var(--bordeaux-profond);
+    background-color: var(--blanc-casse);
+    border: var(--bordeaux-profond);
+}
+
+/* Cartes Produit */
+
+/* -- images et texte au coeurs de la collections -- */
+.bg-collection-section img {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bg-collection-title {
+    font-weight: 700;
+    margin-bottom: 1rem; 
+    color: var(--bordeaux-profond); 
+}
+
+.card {
+    display: flex;
+    flex-direction: column; 
+    border: 1px solid #eee; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); 
+    transition: all 0.3s ease;
+}
+.card:hover, .card:active {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.card-body {
+    display: flex; 
+    flex-direction: column; 
+    flex-grow: 1; 
+}
+.card-title {
+    font-size: 1.25rem;
+}
+.card-text {
+    font-size: 0.9rem; 
+    min-height: 45px;  
+}
+.card-img-top {
+    width: 100%; 
+    height: 350px; 
+    object-fit: cover;
+}
+.card-body .btn {
+    margin-top: auto; 
+}
+
+
+/* Pied de Page (Footer) */
+footer {
+    background-color: #ffffff; 
+    border-top: 1px solid #eee; 
+}
+
+.footer-links a {
+    color: var(--gris-anthracite);
+    text-decoration:none;
+    margin: 0 10px; 
+    transition: color 0.3s ease; 
+}
+
+.footer-links a:hover, .footer-links a:active {
+    color: var(--bordeaux-profond);
+}
+/* == media queries == */
+
+@media (max-width: 768px) {
+    #hero {
+        min-height: 85vh; 
+        background-position: center 50%;
+    }
+    
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero-conteny .col-md-7 {
+        width: 100%;
+        text-align: center; 
+    }
+    #hero .btn-lg {
+        padding: 10px 24px;
+        font-size: 1rem;
+    }
+}
